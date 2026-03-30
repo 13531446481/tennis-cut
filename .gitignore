@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+output/
+debug/
+*.mp4
+
+.vscode/
